@@ -10,7 +10,7 @@ The rate of growth in the number of procedures performed is outstripping the abi
 We wanted to create an easy to use web application that could store everything the excel spreadsheet did whilst providing a simple overview of each patient. Given that the majority of QLD Health applications are created using .NET and Microsoft SQL Server, we used that to make sure any of their IT staff could help make it go live and assist with maintaining it.
 
 ## Current State
-A database has been developed that provides all the functionality of the current excel spreadsheet but with the ease of use and look and feel of a Microsoft .NET web application. This is entirely scalable and functionality to provide a mechanism for patients to rate their symptoms following discharge from the hospital with this data inputting into the db is close to being complete.
+The SQL server database exists and provides all the functionality of the current excel spreadsheet but with the ease of use and look and feel of a Microsoft .NET web application. This is entirely scalable and functionality to provide a mechanism for patients to rate their symptoms following discharge from the hospital with this data inputting into the db is close to being complete.
 
 ## TODO List
 * Fix tests view

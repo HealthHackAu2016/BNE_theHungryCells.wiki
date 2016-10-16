@@ -13,4 +13,6 @@ We wanted to create an easy to use web application that could store everything t
 
 
 ## TODO List
+* Fix tests view
+* Implement login
 * Integrate Twilio (or other similar service) to allow us to send an sms to patients asking them to rate their breathlessness in the weeks following their procedure with the responses incorporated into the database
